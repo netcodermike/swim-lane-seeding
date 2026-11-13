@@ -1,0 +1,11 @@
+{
+  "command": [
+    "node",
+    "app.mjs"
+  ],
+  "expected": {
+    "heats": 2,
+    "topLane": 2,
+    "topSwimmer": "Sol"
+  }
+}
