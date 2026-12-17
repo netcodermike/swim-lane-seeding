@@ -19,3 +19,7 @@ Provide 2 to 10 lanes and distinct swimmer names with positive seed times in sec
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Report field `openLanes`
+
+Lists unused lane numbers for each heat in ascending order, including partially filled heats. Input files can use UTF-8 with or without a byte order mark.
